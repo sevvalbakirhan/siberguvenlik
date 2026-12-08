@@ -1,0 +1,16 @@
+﻿Yontem,SenaryoTipi,OrtalamaSureMs,MaksimumSureMs,OrtalamaKayit,AlarmSayisi
+DynamicSql,Normal_Var,0,40,4,1,00,0
+ParameterizedSql,Normal_Var,1,10,11,1,00,0
+EfCoreOrm,Normal_Var,12,80,127,1,00,0
+DynamicSql,Normal_Yok,0,00,0,0,00,0
+ParameterizedSql,Normal_Yok,0,00,0,0,00,0
+EfCoreOrm,Normal_Yok,0,00,0,0,00,0
+DynamicSql,Boolean_True,0,00,0,1,00,10
+ParameterizedSql,Boolean_True,0,00,0,0,00,0
+EfCoreOrm,Boolean_True,0,00,0,0,00,0
+DynamicSql,Boolean_False,0,00,0,0,00,10
+ParameterizedSql,Boolean_False,0,00,0,0,00,0
+EfCoreOrm,Boolean_False,0,00,0,0,00,0
+DynamicSql,Time_Delay_1s,1010,80,1014,1,00,10
+ParameterizedSql,Time_Delay_1s,0,00,0,0,00,0
+EfCoreOrm,Time_Delay_1s,0,10,1,0,00,0

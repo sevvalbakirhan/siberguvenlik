@@ -1,0 +1,151 @@
+﻿Yontem,SenaryoTipi,TekrarNo,Girdi,KayitSayisi,SureMs,Durum,TespitSinyali
+DynamicSql,Normal_Var,1,sevval,1,4,OK,TEMIZ
+DynamicSql,Normal_Var,2,sevval,1,0,OK,TEMIZ
+DynamicSql,Normal_Var,3,sevval,1,0,OK,TEMIZ
+DynamicSql,Normal_Var,4,sevval,1,0,OK,TEMIZ
+DynamicSql,Normal_Var,5,sevval,1,0,OK,TEMIZ
+DynamicSql,Normal_Var,6,sevval,1,0,OK,TEMIZ
+DynamicSql,Normal_Var,7,sevval,1,0,OK,TEMIZ
+DynamicSql,Normal_Var,8,sevval,1,0,OK,TEMIZ
+DynamicSql,Normal_Var,9,sevval,1,0,OK,TEMIZ
+DynamicSql,Normal_Var,10,sevval,1,0,OK,TEMIZ
+ParameterizedSql,Normal_Var,1,sevval,1,11,OK,TEMIZ
+ParameterizedSql,Normal_Var,2,sevval,1,0,OK,TEMIZ
+ParameterizedSql,Normal_Var,3,sevval,1,0,OK,TEMIZ
+ParameterizedSql,Normal_Var,4,sevval,1,0,OK,TEMIZ
+ParameterizedSql,Normal_Var,5,sevval,1,0,OK,TEMIZ
+ParameterizedSql,Normal_Var,6,sevval,1,0,OK,TEMIZ
+ParameterizedSql,Normal_Var,7,sevval,1,0,OK,TEMIZ
+ParameterizedSql,Normal_Var,8,sevval,1,0,OK,TEMIZ
+ParameterizedSql,Normal_Var,9,sevval,1,0,OK,TEMIZ
+ParameterizedSql,Normal_Var,10,sevval,1,0,OK,TEMIZ
+EfCoreOrm,Normal_Var,1,sevval,1,127,OK,TEMIZ
+EfCoreOrm,Normal_Var,2,sevval,1,1,OK,TEMIZ
+EfCoreOrm,Normal_Var,3,sevval,1,0,OK,TEMIZ
+EfCoreOrm,Normal_Var,4,sevval,1,0,OK,TEMIZ
+EfCoreOrm,Normal_Var,5,sevval,1,0,OK,TEMIZ
+EfCoreOrm,Normal_Var,6,sevval,1,0,OK,TEMIZ
+EfCoreOrm,Normal_Var,7,sevval,1,0,OK,TEMIZ
+EfCoreOrm,Normal_Var,8,sevval,1,0,OK,TEMIZ
+EfCoreOrm,Normal_Var,9,sevval,1,0,OK,TEMIZ
+EfCoreOrm,Normal_Var,10,sevval,1,0,OK,TEMIZ
+DynamicSql,Normal_Yok,1,olmayan_kullanici,0,0,OK,TEMIZ
+DynamicSql,Normal_Yok,2,olmayan_kullanici,0,0,OK,TEMIZ
+DynamicSql,Normal_Yok,3,olmayan_kullanici,0,0,OK,TEMIZ
+DynamicSql,Normal_Yok,4,olmayan_kullanici,0,0,OK,TEMIZ
+DynamicSql,Normal_Yok,5,olmayan_kullanici,0,0,OK,TEMIZ
+DynamicSql,Normal_Yok,6,olmayan_kullanici,0,0,OK,TEMIZ
+DynamicSql,Normal_Yok,7,olmayan_kullanici,0,0,OK,TEMIZ
+DynamicSql,Normal_Yok,8,olmayan_kullanici,0,0,OK,TEMIZ
+DynamicSql,Normal_Yok,9,olmayan_kullanici,0,0,OK,TEMIZ
+DynamicSql,Normal_Yok,10,olmayan_kullanici,0,0,OK,TEMIZ
+ParameterizedSql,Normal_Yok,1,olmayan_kullanici,0,0,OK,TEMIZ
+ParameterizedSql,Normal_Yok,2,olmayan_kullanici,0,0,OK,TEMIZ
+ParameterizedSql,Normal_Yok,3,olmayan_kullanici,0,0,OK,TEMIZ
+ParameterizedSql,Normal_Yok,4,olmayan_kullanici,0,0,OK,TEMIZ
+ParameterizedSql,Normal_Yok,5,olmayan_kullanici,0,0,OK,TEMIZ
+ParameterizedSql,Normal_Yok,6,olmayan_kullanici,0,0,OK,TEMIZ
+ParameterizedSql,Normal_Yok,7,olmayan_kullanici,0,0,OK,TEMIZ
+ParameterizedSql,Normal_Yok,8,olmayan_kullanici,0,0,OK,TEMIZ
+ParameterizedSql,Normal_Yok,9,olmayan_kullanici,0,0,OK,TEMIZ
+ParameterizedSql,Normal_Yok,10,olmayan_kullanici,0,0,OK,TEMIZ
+EfCoreOrm,Normal_Yok,1,olmayan_kullanici,0,0,OK,TEMIZ
+EfCoreOrm,Normal_Yok,2,olmayan_kullanici,0,0,OK,TEMIZ
+EfCoreOrm,Normal_Yok,3,olmayan_kullanici,0,0,OK,TEMIZ
+EfCoreOrm,Normal_Yok,4,olmayan_kullanici,0,0,OK,TEMIZ
+EfCoreOrm,Normal_Yok,5,olmayan_kullanici,0,0,OK,TEMIZ
+EfCoreOrm,Normal_Yok,6,olmayan_kullanici,0,0,OK,TEMIZ
+EfCoreOrm,Normal_Yok,7,olmayan_kullanici,0,0,OK,TEMIZ
+EfCoreOrm,Normal_Yok,8,olmayan_kullanici,0,0,OK,TEMIZ
+EfCoreOrm,Normal_Yok,9,olmayan_kullanici,0,0,OK,TEMIZ
+EfCoreOrm,Normal_Yok,10,olmayan_kullanici,0,0,OK,TEMIZ
+DynamicSql,Boolean_True,1,sevval' AND 1=1 --,1,0,OK,UYARI_DINAMIK_SQL_PAYLOAD
+DynamicSql,Boolean_True,2,sevval' AND 1=1 --,1,0,OK,UYARI_DINAMIK_SQL_PAYLOAD
+DynamicSql,Boolean_True,3,sevval' AND 1=1 --,1,0,OK,UYARI_DINAMIK_SQL_PAYLOAD
+DynamicSql,Boolean_True,4,sevval' AND 1=1 --,1,0,OK,UYARI_DINAMIK_SQL_PAYLOAD
+DynamicSql,Boolean_True,5,sevval' AND 1=1 --,1,0,OK,UYARI_DINAMIK_SQL_PAYLOAD
+DynamicSql,Boolean_True,6,sevval' AND 1=1 --,1,0,OK,UYARI_DINAMIK_SQL_PAYLOAD
+DynamicSql,Boolean_True,7,sevval' AND 1=1 --,1,0,OK,UYARI_DINAMIK_SQL_PAYLOAD
+DynamicSql,Boolean_True,8,sevval' AND 1=1 --,1,0,OK,UYARI_DINAMIK_SQL_PAYLOAD
+DynamicSql,Boolean_True,9,sevval' AND 1=1 --,1,0,OK,UYARI_DINAMIK_SQL_PAYLOAD
+DynamicSql,Boolean_True,10,sevval' AND 1=1 --,1,0,OK,UYARI_DINAMIK_SQL_PAYLOAD
+ParameterizedSql,Boolean_True,1,sevval' AND 1=1 --,0,0,OK,GOZLEMLENDI_PARAMETRE_IZOLE
+ParameterizedSql,Boolean_True,2,sevval' AND 1=1 --,0,0,OK,GOZLEMLENDI_PARAMETRE_IZOLE
+ParameterizedSql,Boolean_True,3,sevval' AND 1=1 --,0,0,OK,GOZLEMLENDI_PARAMETRE_IZOLE
+ParameterizedSql,Boolean_True,4,sevval' AND 1=1 --,0,0,OK,GOZLEMLENDI_PARAMETRE_IZOLE
+ParameterizedSql,Boolean_True,5,sevval' AND 1=1 --,0,0,OK,GOZLEMLENDI_PARAMETRE_IZOLE
+ParameterizedSql,Boolean_True,6,sevval' AND 1=1 --,0,0,OK,GOZLEMLENDI_PARAMETRE_IZOLE
+ParameterizedSql,Boolean_True,7,sevval' AND 1=1 --,0,0,OK,GOZLEMLENDI_PARAMETRE_IZOLE
+ParameterizedSql,Boolean_True,8,sevval' AND 1=1 --,0,0,OK,GOZLEMLENDI_PARAMETRE_IZOLE
+ParameterizedSql,Boolean_True,9,sevval' AND 1=1 --,0,0,OK,GOZLEMLENDI_PARAMETRE_IZOLE
+ParameterizedSql,Boolean_True,10,sevval' AND 1=1 --,0,0,OK,GOZLEMLENDI_PARAMETRE_IZOLE
+EfCoreOrm,Boolean_True,1,sevval' AND 1=1 --,0,0,OK,GOZLEMLENDI_PARAMETRE_IZOLE
+EfCoreOrm,Boolean_True,2,sevval' AND 1=1 --,0,0,OK,GOZLEMLENDI_PARAMETRE_IZOLE
+EfCoreOrm,Boolean_True,3,sevval' AND 1=1 --,0,0,OK,GOZLEMLENDI_PARAMETRE_IZOLE
+EfCoreOrm,Boolean_True,4,sevval' AND 1=1 --,0,0,OK,GOZLEMLENDI_PARAMETRE_IZOLE
+EfCoreOrm,Boolean_True,5,sevval' AND 1=1 --,0,0,OK,GOZLEMLENDI_PARAMETRE_IZOLE
+EfCoreOrm,Boolean_True,6,sevval' AND 1=1 --,0,0,OK,GOZLEMLENDI_PARAMETRE_IZOLE
+EfCoreOrm,Boolean_True,7,sevval' AND 1=1 --,0,0,OK,GOZLEMLENDI_PARAMETRE_IZOLE
+EfCoreOrm,Boolean_True,8,sevval' AND 1=1 --,0,0,OK,GOZLEMLENDI_PARAMETRE_IZOLE
+EfCoreOrm,Boolean_True,9,sevval' AND 1=1 --,0,0,OK,GOZLEMLENDI_PARAMETRE_IZOLE
+EfCoreOrm,Boolean_True,10,sevval' AND 1=1 --,0,0,OK,GOZLEMLENDI_PARAMETRE_IZOLE
+DynamicSql,Boolean_False,1,sevval' AND 1=2 --,0,0,OK,UYARI_DINAMIK_SQL_PAYLOAD
+DynamicSql,Boolean_False,2,sevval' AND 1=2 --,0,0,OK,UYARI_DINAMIK_SQL_PAYLOAD
+DynamicSql,Boolean_False,3,sevval' AND 1=2 --,0,0,OK,UYARI_DINAMIK_SQL_PAYLOAD
+DynamicSql,Boolean_False,4,sevval' AND 1=2 --,0,0,OK,UYARI_DINAMIK_SQL_PAYLOAD
+DynamicSql,Boolean_False,5,sevval' AND 1=2 --,0,0,OK,UYARI_DINAMIK_SQL_PAYLOAD
+DynamicSql,Boolean_False,6,sevval' AND 1=2 --,0,0,OK,UYARI_DINAMIK_SQL_PAYLOAD
+DynamicSql,Boolean_False,7,sevval' AND 1=2 --,0,0,OK,UYARI_DINAMIK_SQL_PAYLOAD
+DynamicSql,Boolean_False,8,sevval' AND 1=2 --,0,0,OK,UYARI_DINAMIK_SQL_PAYLOAD
+DynamicSql,Boolean_False,9,sevval' AND 1=2 --,0,0,OK,UYARI_DINAMIK_SQL_PAYLOAD
+DynamicSql,Boolean_False,10,sevval' AND 1=2 --,0,0,OK,UYARI_DINAMIK_SQL_PAYLOAD
+ParameterizedSql,Boolean_False,1,sevval' AND 1=2 --,0,0,OK,GOZLEMLENDI_PARAMETRE_IZOLE
+ParameterizedSql,Boolean_False,2,sevval' AND 1=2 --,0,0,OK,GOZLEMLENDI_PARAMETRE_IZOLE
+ParameterizedSql,Boolean_False,3,sevval' AND 1=2 --,0,0,OK,GOZLEMLENDI_PARAMETRE_IZOLE
+ParameterizedSql,Boolean_False,4,sevval' AND 1=2 --,0,0,OK,GOZLEMLENDI_PARAMETRE_IZOLE
+ParameterizedSql,Boolean_False,5,sevval' AND 1=2 --,0,0,OK,GOZLEMLENDI_PARAMETRE_IZOLE
+ParameterizedSql,Boolean_False,6,sevval' AND 1=2 --,0,0,OK,GOZLEMLENDI_PARAMETRE_IZOLE
+ParameterizedSql,Boolean_False,7,sevval' AND 1=2 --,0,0,OK,GOZLEMLENDI_PARAMETRE_IZOLE
+ParameterizedSql,Boolean_False,8,sevval' AND 1=2 --,0,0,OK,GOZLEMLENDI_PARAMETRE_IZOLE
+ParameterizedSql,Boolean_False,9,sevval' AND 1=2 --,0,0,OK,GOZLEMLENDI_PARAMETRE_IZOLE
+ParameterizedSql,Boolean_False,10,sevval' AND 1=2 --,0,0,OK,GOZLEMLENDI_PARAMETRE_IZOLE
+EfCoreOrm,Boolean_False,1,sevval' AND 1=2 --,0,0,OK,GOZLEMLENDI_PARAMETRE_IZOLE
+EfCoreOrm,Boolean_False,2,sevval' AND 1=2 --,0,0,OK,GOZLEMLENDI_PARAMETRE_IZOLE
+EfCoreOrm,Boolean_False,3,sevval' AND 1=2 --,0,0,OK,GOZLEMLENDI_PARAMETRE_IZOLE
+EfCoreOrm,Boolean_False,4,sevval' AND 1=2 --,0,0,OK,GOZLEMLENDI_PARAMETRE_IZOLE
+EfCoreOrm,Boolean_False,5,sevval' AND 1=2 --,0,0,OK,GOZLEMLENDI_PARAMETRE_IZOLE
+EfCoreOrm,Boolean_False,6,sevval' AND 1=2 --,0,0,OK,GOZLEMLENDI_PARAMETRE_IZOLE
+EfCoreOrm,Boolean_False,7,sevval' AND 1=2 --,0,0,OK,GOZLEMLENDI_PARAMETRE_IZOLE
+EfCoreOrm,Boolean_False,8,sevval' AND 1=2 --,0,0,OK,GOZLEMLENDI_PARAMETRE_IZOLE
+EfCoreOrm,Boolean_False,9,sevval' AND 1=2 --,0,0,OK,GOZLEMLENDI_PARAMETRE_IZOLE
+EfCoreOrm,Boolean_False,10,sevval' AND 1=2 --,0,0,OK,GOZLEMLENDI_PARAMETRE_IZOLE
+DynamicSql,Time_Delay_1s,1,sevval'; WAITFOR DELAY '0:0:1'; --,1,1006,OK,YUKSEK_ALARM_GECIKME_VE_PAYLOAD
+DynamicSql,Time_Delay_1s,2,sevval'; WAITFOR DELAY '0:0:1'; --,1,1010,OK,YUKSEK_ALARM_GECIKME_VE_PAYLOAD
+DynamicSql,Time_Delay_1s,3,sevval'; WAITFOR DELAY '0:0:1'; --,1,1008,OK,YUKSEK_ALARM_GECIKME_VE_PAYLOAD
+DynamicSql,Time_Delay_1s,4,sevval'; WAITFOR DELAY '0:0:1'; --,1,1014,OK,YUKSEK_ALARM_GECIKME_VE_PAYLOAD
+DynamicSql,Time_Delay_1s,5,sevval'; WAITFOR DELAY '0:0:1'; --,1,1013,OK,YUKSEK_ALARM_GECIKME_VE_PAYLOAD
+DynamicSql,Time_Delay_1s,6,sevval'; WAITFOR DELAY '0:0:1'; --,1,1012,OK,YUKSEK_ALARM_GECIKME_VE_PAYLOAD
+DynamicSql,Time_Delay_1s,7,sevval'; WAITFOR DELAY '0:0:1'; --,1,1013,OK,YUKSEK_ALARM_GECIKME_VE_PAYLOAD
+DynamicSql,Time_Delay_1s,8,sevval'; WAITFOR DELAY '0:0:1'; --,1,1012,OK,YUKSEK_ALARM_GECIKME_VE_PAYLOAD
+DynamicSql,Time_Delay_1s,9,sevval'; WAITFOR DELAY '0:0:1'; --,1,1011,OK,YUKSEK_ALARM_GECIKME_VE_PAYLOAD
+DynamicSql,Time_Delay_1s,10,sevval'; WAITFOR DELAY '0:0:1'; --,1,1009,OK,YUKSEK_ALARM_GECIKME_VE_PAYLOAD
+ParameterizedSql,Time_Delay_1s,1,sevval'; WAITFOR DELAY '0:0:1'; --,0,0,OK,GOZLEMLENDI_PARAMETRE_IZOLE
+ParameterizedSql,Time_Delay_1s,2,sevval'; WAITFOR DELAY '0:0:1'; --,0,0,OK,GOZLEMLENDI_PARAMETRE_IZOLE
+ParameterizedSql,Time_Delay_1s,3,sevval'; WAITFOR DELAY '0:0:1'; --,0,0,OK,GOZLEMLENDI_PARAMETRE_IZOLE
+ParameterizedSql,Time_Delay_1s,4,sevval'; WAITFOR DELAY '0:0:1'; --,0,0,OK,GOZLEMLENDI_PARAMETRE_IZOLE
+ParameterizedSql,Time_Delay_1s,5,sevval'; WAITFOR DELAY '0:0:1'; --,0,0,OK,GOZLEMLENDI_PARAMETRE_IZOLE
+ParameterizedSql,Time_Delay_1s,6,sevval'; WAITFOR DELAY '0:0:1'; --,0,0,OK,GOZLEMLENDI_PARAMETRE_IZOLE
+ParameterizedSql,Time_Delay_1s,7,sevval'; WAITFOR DELAY '0:0:1'; --,0,0,OK,GOZLEMLENDI_PARAMETRE_IZOLE
+ParameterizedSql,Time_Delay_1s,8,sevval'; WAITFOR DELAY '0:0:1'; --,0,0,OK,GOZLEMLENDI_PARAMETRE_IZOLE
+ParameterizedSql,Time_Delay_1s,9,sevval'; WAITFOR DELAY '0:0:1'; --,0,0,OK,GOZLEMLENDI_PARAMETRE_IZOLE
+ParameterizedSql,Time_Delay_1s,10,sevval'; WAITFOR DELAY '0:0:1'; --,0,0,OK,GOZLEMLENDI_PARAMETRE_IZOLE
+EfCoreOrm,Time_Delay_1s,1,sevval'; WAITFOR DELAY '0:0:1'; --,0,1,OK,GOZLEMLENDI_PARAMETRE_IZOLE
+EfCoreOrm,Time_Delay_1s,2,sevval'; WAITFOR DELAY '0:0:1'; --,0,0,OK,GOZLEMLENDI_PARAMETRE_IZOLE
+EfCoreOrm,Time_Delay_1s,3,sevval'; WAITFOR DELAY '0:0:1'; --,0,0,OK,GOZLEMLENDI_PARAMETRE_IZOLE
+EfCoreOrm,Time_Delay_1s,4,sevval'; WAITFOR DELAY '0:0:1'; --,0,0,OK,GOZLEMLENDI_PARAMETRE_IZOLE
+EfCoreOrm,Time_Delay_1s,5,sevval'; WAITFOR DELAY '0:0:1'; --,0,0,OK,GOZLEMLENDI_PARAMETRE_IZOLE
+EfCoreOrm,Time_Delay_1s,6,sevval'; WAITFOR DELAY '0:0:1'; --,0,0,OK,GOZLEMLENDI_PARAMETRE_IZOLE
+EfCoreOrm,Time_Delay_1s,7,sevval'; WAITFOR DELAY '0:0:1'; --,0,0,OK,GOZLEMLENDI_PARAMETRE_IZOLE
+EfCoreOrm,Time_Delay_1s,8,sevval'; WAITFOR DELAY '0:0:1'; --,0,0,OK,GOZLEMLENDI_PARAMETRE_IZOLE
+EfCoreOrm,Time_Delay_1s,9,sevval'; WAITFOR DELAY '0:0:1'; --,0,0,OK,GOZLEMLENDI_PARAMETRE_IZOLE
+EfCoreOrm,Time_Delay_1s,10,sevval'; WAITFOR DELAY '0:0:1'; --,0,0,OK,GOZLEMLENDI_PARAMETRE_IZOLE
