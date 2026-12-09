@@ -1,0 +1,161 @@
+MİNİ SIEM - WIRESHARK VE TSHARK ÖĞRENCİ LABORATUVAR RAPORU
+
+
+DENEY - WIRESHARK İLE PAKET YAKALAMA
+
+İlk olarak Wireshark programını açtım. Bilgisayarımda kullanılan ağ arayüzünü seçerek ağ trafiğini inceledim. Normal ağ trafiğini yakalamak için kısa süreli bir kayıt aldım. Daha sonra yakaladığım paketleri PCAP dosyası olarak kaydettim.
+
+Kaydettiğim dosyayı Mini SIEM Python kodunun bulunduğu mini adlı klasöre yerleştirdim.
+
+İnceleme sırasında SSDP, HTTP ve ICMP gibi protokollere ait paketlerle karşılaştım.
+
+
+DENEY - PCAP ANALİZİ
+
+İlk olarak Python kodunu çalıştırabilmek için TShark'ın bilgisayarımda kurulu olduğunu kontrol ettim.
+
+Daha sonra Mini SIEM Python dosyasını açtım. Kodda bulunan eşik değerlerini kontrol ettim ve başlangıçta düşük eşik değerleriyle analiz yaptım.
+
+Terminal üzerinden aşağıdaki komutu kullandım:
+
+python mini_siem.py --pcap "trafik.pcap"
+
+Program PCAP dosyasındaki paketleri TShark yardımıyla okuyarak analiz etti.
+
+Analiz sonucunda bazı şüpheli trafik alarmları oluştu. Oluşan alarmlar siem_alerts.log dosyasına kaydedildi.
+
+DENEY - CANLI ANALİZ
+
+Mini SIEM kodunun canlı analiz özelliğini inceledim. Bu özellik sayesinde TShark üzerinden seçilen ağ arayüzündeki paketler anlık olarak analiz edilebilmektedir.
+
+Canlı analiz için aşağıdaki komut kullanılmaktadır:
+
+python mini_siem.py --interface 1
+
+Canlı analiz sırasında paketler geldikçe Mini SIEM tarafından kontrol edilir ve belirlenen kurallara uygun trafik bulunduğunda alarm oluşturulur.
+
+
+DENEY - ALARMLARIN WIRESHARK İLE DOĞRULANMASI
+
+Mini SIEM tarafından oluşturulan alarmları Wireshark üzerinden incelemeye başladım.
+
+Öncelikle analiz sonucunda oluşan log dosyasını açtım. Daha sonra log içerisinde bulunan kaynak IP adreslerini Wireshark filtrelerinde kullandım.
+
+Örnek olarak aşağıdaki filtreyi kullandım:
+
+ip.addr == 172.16.107.11
+
+Bu filtre sonucunda 172.16.107.11 IP adresiyle ilişkili paketleri görüntüledim.
+
+İnceleme sırasında aşağıdaki paketleri buldum:
+
+Paket 5189 - M-SEARCH * HTTP/1.1 Paket 6387 - M-SEARCH * HTTP/1.1 Paket 9220 - M-SEARCH * HTTP/1.1 Paket 10168 - M-SEARCH * HTTP/1.1
+
+Kaynak IP adresi 172.16.107.11, hedef IP adresi ise 239.255.255.250 olarak görünüyordu.
+
+DENEY - SLIDING TIME WINDOW VE EŞİK DEĞERLERİ
+
+Bu deneyde Mini SIEM kodundaki eşik değerlerini değiştirdim ve aynı PCAP dosyasını farklı ayarlarla analiz ettim.
+
+Kodda bulunan zaman penceresi 10 saniye olarak ayarlanmıştır.
+
+İlk analizde düşük eşik değerlerini kullandım. Bunun için SYN, ICMP, DNS, HTTP, PORT_SCAN, RST, BROADCAST ve HTTP_401 değerlerini 3 yaptım.
+
+Düşük eşiklerle yaptığım analizde aşağıdaki alarmları gördüm:
+
+BROADCAST_ACTIVITY ICMP_FLOOD_SUSPECT HTTP_FLOOD_SUSPECT PLAINTEXT_HTTP
+
+Örneğin 172.16.107.11 kaynak IP adresi için HTTP_FLOOD_SUSPECT alarmı oluştu.
+
+İkinci analizde eşik değerlerini 100 yaptım ve aynı PCAP dosyasını tekrar analiz ettim.
+
+Son olarak eşik değerlerini varsayılan ayarlara geri yükledim.
+
+Eşik değişikliğinin alarm sayısını etkilediğini gördüm. Düşük eşiklerde normal trafik de alarm oluşturabilir. Yüksek eşiklerde ise bazı şüpheli faaliyetler tespit edilemeyebilir.
+
+DENEY - SOC ANALİSTİ VAKA RAPORU
+
+Mini SIEM analizinde oluşan HTTP_FLOOD_SUSPECT alarmını incelemek için seçtim.
+
+Alarm bilgilerinde kaynak IP adresinin 172.16.107.11 olduğunu gördüm.
+
+Wireshark üzerinden bu IP adresini filtreledim ve ilgili paketleri inceledim.
+
+İnceleme sonucunda aşağıdaki paketleri buldum:
+
+5189 6387 9220 10168
+
+Bu paketlerde M-SEARCH istekleri gönderildiğini gördüm. Hedef IP adresi 239.255.255.250 idi.
+
+Bu adres multicast adresidir ve SSDP/UPnP cihaz keşfinde kullanılır.
+
+Olayın kesin bir saldırı olduğunu söylemek mümkün değildir. Normal ağ cihazlarının birbirini keşfetmesi sırasında da bu tür trafik oluşabilir.
+
+Bu nedenle olayın riskini düşük-orta olarak değerlendirdim. Kaynak cihazın UPnP trafiğinin normal olup olmadığının kontrol edilmesi gerektiğini düşündüm.
+
+DEĞERLENDİRME SORULARI
+Wireshark ile Mini SIEM arasındaki fark nedir?
+
+Wireshark ağ paketlerini ayrıntılı incelemek için kullanılır. Mini SIEM ise ağ trafiğini belirli kurallara göre analiz ederek şüpheli durumlarda alarm üretir.
+
+TShark ne işe yarar?
+
+TShark, Wireshark'ın komut satırı üzerinden çalışan sürümüdür. PCAP dosyalarını terminal üzerinden analiz etmeyi sağlar.
+
+Sliding Time Window neden kullanılır?
+
+Belirli bir zaman aralığındaki paketleri saymak ve kısa sürede gerçekleşen yoğun trafik davranışlarını tespit etmek için kullanılır.
+
+SYN ve ACK bayraklarının anlamı nedir?
+
+SYN TCP bağlantısını başlatmak için kullanılır. ACK ise alınan verinin veya segmentin onaylandığını belirtir.
+
+ARP eşleşme değişimi kesin saldırı kanıtı mıdır?
+
+Hayır. ARP değişimi saldırıdan kaynaklanabileceği gibi DHCP değişikliği veya ağ cihazının değiştirilmesi nedeniyle de oluşabilir.
+
+HTTP 401 yanıtı neden tek başına saldırı göstergesi değildir?
+
+HTTP 401 kimlik doğrulamanın gerekli olduğunu veya kimlik bilgilerinin kabul edilmediğini gösterir. Yanlış parola girilmesi gibi normal durumlarda da oluşabilir.
+
+HTTPS içindeki HTTP istekleri neden normal yakalamada okunamaz?
+
+HTTPS, HTTP verilerini TLS ile şifreler. Bu nedenle gerekli şifre çözme bilgileri olmadan isteklerin içeriği okunamaz.
+
+Eşik değerinin düşürülmesi hangi riski artırır?
+
+False Positive riskini artırır. Normal trafik de şüpheli olarak algılanabilir.
+
+SIEM, IDS ve SOC arasındaki fark nedir?
+
+SIEM güvenlik kayıtlarını toplar ve analiz eder. IDS şüpheli ağ veya sistem faaliyetlerini tespit eder. SOC ise güvenlik olaylarını takip eden ve müdahale eden ekiptir.
+
+Bir alarmı doğrulamak için hangi ek deliller gerekir?
+
+Wireshark paketleri, kaynak ve hedef IP adresleri, port bilgileri, TCP bayrakları, firewall kayıtları ve sistem logları incelenmelidir.
+
+SORUN GİDERME
+
+Çalışma sırasında Python kodunda THRESHOLDS bölümünü yanlış yazdığım için hata aldım.
+
+Sorunu çözmek için WINDOW değişkenini sözlük dışına aldım ve eşik değerlerini doğru sözlük yapısında düzenledim.
+
+Düzeltilmiş kodda eşik değerleri şu şekilde tanımlandı:
+
+WINDOW = 10
+
+THRESHOLDS = { "SYN": 3, "ICMP": 3, "DNS": 3, "HTTP": 3, "PORT_SCAN": 3, "RST": 3, "BROADCAST": 3, "HTTP_401": 3 }
+
+Daha sonra programı tekrar çalıştırdım ve analiz işlemini gerçekleştirdim.
+
+GENEL SONUÇ
+
+Bu laboratuvar çalışmasında Wireshark, TShark ve Python kullanarak ağ trafiğini analiz ettim.
+
+Mini SIEM programı sayesinde farklı ağ paketlerini inceleyerek belirli kurallara göre güvenlik alarmları oluşturdum.
+
+Farklı eşik değerlerini kullanarak alarm sayısının nasıl değiştiğini gözlemledim. Wireshark üzerinden Mini SIEM tarafından oluşturulan bir alarmı inceleyerek ilgili paketleri buldum.
+
+İncelediğim M-SEARCH paketlerinin normal UPnP cihaz keşif trafiği olabileceğini gördüm. Böylece her güvenlik alarmının kesin bir saldırı anlamına gelmediğini öğrendim.
+
+Bu çalışma sayesinde ağ paketlerinin incelenmesi, güvenlik alarmlarının değerlendirilmesi ve yanlış pozitif kavramı hakkında bilgi edindim.

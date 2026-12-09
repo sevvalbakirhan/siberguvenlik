@@ -1,0 +1,41 @@
+Deney 6 — SOC Analisti Vaka Raporu
+Alan
+
+Öğrenci bulgusu
+
+Olay zamanı
+
+08.12.2026, yaklaşık 13:22:57
+
+Kaynak/hedef IP
+
+172.16.107.11 → 239.255.255.250
+
+Protokol ve OSI katmanı
+
+SSDP – Katman 7, UDP – Katman 4
+
+Alarm türü
+
+HTTP_FLOOD_SUSPECT
+
+Wireshark paket numarası
+
+5189, 6387, 9220, 10168
+
+Gözlenen delil
+
+Kaynak IP adresinden multicast adresine dört adet M-SEARCH isteği gönderilmiştir.
+
+Alternatif normal açıklama
+
+UPnP protokolü ile ağdaki cihazların keşfedilmesi amacıyla gönderilen normal SSDP istekleri olabilir.
+
+Risk değerlendirmesi
+
+Düşük-Orta. Mevcut delil saldırıyı doğrulamamaktadır.
+
+Önerilen müdahale
+
+Kaynak cihaz belirlenmeli, UPnP trafiğinin normal olup olmadığı kontrol edilmelidir.
+
